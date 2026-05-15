@@ -18,12 +18,12 @@ TwoOptionMenuStrings:
 	assert_table_length NUM_TWO_OPTION_MENUS
 
 .NoYesMenu:
-	db   "NO"
-	next "YES@"
+	db   "NON"
+	next "OUI@"
 
 .YesNoMenu:
-	db   "YES"
-	next "NO@"
+	db   "OUI"
+	next "NON@"
 
 .NorthWestMenu:
 	db   "NORTH"
@@ -38,9 +38,9 @@ TwoOptionMenuStrings:
 	next "EAST@"
 
 .TradeCancelMenu:
-	db   "TRADE"
-	next "CANCEL@"
+	db   "ECHANGER"
+	next "ANNULER@"
 
 .HealCancelMenu:
-	db   "HEAL"
-	next "CANCEL@"
+	db   "SOIGNER"
+	next "ANNULER@"

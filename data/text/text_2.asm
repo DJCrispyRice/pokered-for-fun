@@ -858,21 +858,21 @@ _HurtByLeechSeedText::
 	prompt
 
 _EnemyMonFaintedText::
-	text "Enemy @"
+	text "Le @"
 	text_ram wEnemyMonNick
 	text_start
-	line "fainted!"
+	line "est KO!"
 	prompt
 
 _MoneyForWinningText::
-	text "<PLAYER> got ¥@"
+	text "<PLAYER> obtient ¥@"
 	text_bcd wAmountMoneyWon, 3 | LEADING_ZEROES | LEFT_ALIGN
 	text_start
-	line "for winning!"
+	line "pour sa victoire!"
 	prompt
 
 _TrainerDefeatedText::
-	text "<PLAYER> defeated"
+	text "<PLAYER> a battu"
 	line "@"
 	text_ram wTrainerName
 	text "!"
@@ -881,70 +881,71 @@ _TrainerDefeatedText::
 _PlayerMonFaintedText::
 	text_ram wBattleMonNick
 	text_start
-	line "fainted!"
+	line "est KO!"
 	prompt
 
 _UseNextMonText::
-	text "Use next #MON?"
+	text "Utiliser le"
+	line "prochain #MON?"
 	done
 
 _Rival1WinText::
-	text "<RIVAL>: Yeah! Am"
-	line "I great or what?"
+	text "<RIVAL>: Héhé,"
+	line "Je suis le meilleur"
+	cont "ou quoi?"
 	prompt
 
 _PlayerBlackedOutText2::
-	text "<PLAYER> is out of"
-	line "useable #MON!"
+	text "<PLAYER> n'a plus"
+	line "de #MON!"
 
-	para "<PLAYER> blacked"
-	line "out!"
+	para "<PLAYER> s'enfuit."
 	prompt
 
 _LinkBattleLostText::
-	text "<PLAYER> lost to"
-	line "@"
+	text "<PLAYER> a perdu"
+	line "contre @"
 	text_ram wTrainerName
 	text "!"
 	prompt
 
 _TrainerAboutToUseText::
 	text_ram wTrainerName
-	text " is"
-	line "about to use"
+	text " va"
+	line "utiliser"
 	cont "@"
 	text_ram wEnemyMonNick
-	text "!"
+	text "."
 
-	para "Will <PLAYER>"
-	line "change #MON?"
+	para "<PLAYER> va t-il"
+	line "changer de #MON?"
 	done
 
 _TrainerSentOutText::
 	text_ram wTrainerName
-	text " sent"
-	line "out @"
+	text " envoie"
+	line "@"
 	text_ram wEnemyMonNick
 	text "!"
 	done
 
 _NoWillText::
-	text "There's no will"
-	line "to fight!"
+	text "Il ne veut pas"
+	line "se battre!"
 	prompt
 
 _CantEscapeText::
-	text "Can't escape!"
+	text "Pas de fuite possible."
 	prompt
 
 _NoRunningText::
-	text "No! There's no"
-	line "running from a"
-	cont "trainer battle!"
+	text "Impossible de"
+	line "s'enfuir contre"
+	cont "un dresseur!"
 	prompt
 
 _GotAwayText::
-	text "Got away safely!"
+	text "<PLAYER> s'enfuit."
 	prompt
 
 _ItemsCantBeUsedHereText::
@@ -1684,8 +1685,8 @@ _WhereWouldYouLikeText::
 	done
 
 _PleaseWaitText::
-	text "OK, please wait"
-	line "just a moment."
+	text "OK, patientez"
+	line "un instant."
 	done
 
 _LinkCanceledText::
@@ -1694,81 +1695,89 @@ _LinkCanceledText::
 	done
 
 _OakSpeechText1::
-	text "Hello there!"
-	line "Welcome to the"
-	cont "world of #MON!"
+	text "Bonjour!"
+	line "Bienvenue dans le"
+	cont "monde de #MON!"
 
-	para "My name is OAK!"
-	line "People call me"
-	cont "the #MON PROF!"
+	para "Mon nom est CHEN!"
+	line "Tout le monde"
+	cont "m'appelle"
+	cont "le PROF. #MON!"
 	prompt
 
 _OakSpeechText2A::
-	text "This world is"
-	line "inhabited by"
-	cont "creatures called"
+	text "Le monde est"
+	line "peuplé de"
+	cont "créatures nommées"
 	cont "#MON!@"
 	text_end
 
 _OakSpeechText2B::
 	text_start
 
-	para "For some people,"
-	line "#MON are"
-	cont "pets. Others use"
-	cont "them for fights."
+	para "Pour certains,"
+	line "Les #MON"
+	cont "sont des amis."
+	cont "Pour d'autres,"
+	cont "des combattants."
 
-	para "Myself..."
+	para "En ce qui me"
+	line "concerne..."
 
-	para "I study #MON"
-	line "as a profession."
+	para "J'étudie les"
+	line "#MON,"
+	cont "c'est mon métier."
 	prompt
 
 _IntroducePlayerText::
-	text "First, what is"
-	line "your name?"
+	text "Quel est ton nom?"
 	prompt
 
 _IntroduceRivalText::
-	text "This is my grand-"
-	line "son. He's been"
-	cont "your rival since"
-	cont "you were a baby."
+	text "Voici mon petit"
+	line "fils. Il est"
+	cont "ton rival depuis"
+	cont "ton enfance."
 
-	para "...Erm, what is"
-	line "his name again?"
+	para "...Hmm..."
+	line "tu te souviens"
+	cont "de son nom?"
 	prompt
 
 _OakSpeechText3::
 	text "<PLAYER>!"
 
-	para "Your very own"
-	line "#MON legend is"
-	cont "about to unfold!"
+	para "Ton aventure"
+	line "#MON va" 
+	cont "commencer!"
 
-	para "A world of dreams"
-	line "and adventures"
-	cont "with #MON"
-	cont "awaits! Let's go!"
+	para "Un monde de reves"
+	line "et de défis"
+	cont "avec les #MON"
+	cont "t'attend!"
+	
+	para "Allons-y!"
 	done
 
 _DoYouWantToNicknameText::
-	text "Do you want to"
-	line "give a nickname"
-	cont "to @"
+	text "Veux-tu donner"
+	line "un surnom"
+	cont "au @"
 	text_ram wNameBuffer
 	text "?"
 	done
 
 _YourNameIsText::
-	text "Right! So your"
-	line "name is <PLAYER>!"
+	text "Ah oui! Bien sur!"
+	line "Tu t'appelles"
+	cont "<PLAYER>!"
 	prompt
 
 _HisNameIsText::
-	text "That's right! I"
-	line "remember now! His"
-	cont "name is <RIVAL>!"
+	text "Comment ai-je pu"
+	line "oublier..."
+	cont "Il s'appelle"
+	cont "<RIVAL>!"
 	prompt
 
 _WillBeTradedText::
@@ -1782,7 +1791,7 @@ _WillBeTradedText::
 
 _TextIDErrorText::
 	text_decimal hTextID, 1, 2
-	text " ERROR."
+	text " ERREUR."
 	done
 
 _ContCharText::

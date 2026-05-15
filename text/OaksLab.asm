@@ -1,97 +1,93 @@
 _OaksLabRivalGrampsIsntAroundText::
-	text "<RIVAL>: Yo"
-	line "<PLAYER>! Gramps"
-	cont "isn't around!"
+	text "<RIVAL>: Hé!"
+	line "<PLAYER>! Papi"
+	cont "n'est pas encore la."
 	done
 
 _OaksLabRivalGoAheadAndChooseText::
-	text "<RIVAL>: Heh, I"
-	line "don't need to be"
-	cont "greedy like you!"
-
-	para "Go ahead and"
-	line "choose, <PLAYER>!"
+	text "<RIVAL>: Vas-y,"
+	line "choisis d'abord."
 	done
 
 _OaksLabRivalMyPokemonLooksStrongerText::
-	text "<RIVAL>: My"
-	line "#MON looks a"
-	cont "lot stronger."
+	text "<RIVAL>: Mon"
+	line "#MON a l'air"
+	cont "plus puissant."
 	done
 
 _OaksLabThoseArePokeBallsText::
-	text "Those are #"
-	line "BALLs. They"
-	cont "contain #MON!"
+	text "Ce sont #"
+	line "BALLs. Elles contiennent"
+	cont "des #MON!"
 	done
 
 _OaksLabYouWantCharmanderText::
-	text "So! You want the"
-	line "fire #MON,"
-	cont "CHARMANDER?"
+	text "OK! Tu veux le"
+	line "petit oiseau tout"
+	cont "mimi, ROUCOOL?"
 	done
 
 _OaksLabYouWantSquirtleText::
-	text "So! You want the"
-	line "water #MON,"
-	cont "SQUIRTLE?"
+	text "OK! Tu veux le"
+	line "petit oiseau trop"
+	cont "vénere, PIAFABEC?"
 	done
 
 _OaksLabYouWantBulbasaurText::
-	text "So! You want the"
-	line "plant #MON,"
-	cont "BULBASAUR?"
+	text "OK! Tu veux le"
+	line "petit rat trop"
+	cont "chou, RATTATA?"
 	done
 
 _OaksLabMonEnergeticText::
-	text "This #MON is"
-	line "really energetic!"
+	text "Super choix!"
 	prompt
 
 _OaksLabReceivedMonText::
-	text "<PLAYER> received"
-	line "a @"
+	text "<PLAYER> a choisi"
+	line "un @"
 	text_ram wNameBuffer
 	text "!@"
 	text_end
 
 _OaksLabLastMonText::
-	text "That's PROF.OAK's"
-	line "last #MON!"
+	text "Pas touche!"
 	done
 
 _OaksLabOak1WhichPokemonDoYouWantText::
-	text "OAK: Now, <PLAYER>,"
-	line "which #MON do"
-	cont "you want?"
+	text "OAK: <PLAYER>,"
+	line "avec quel #MON"
+	cont "veux-tu démarrer"
+	cont "ton aventure?"
 	done
 
 _OaksLabOak1YourPokemonCanFightText::
-	text "OAK: If a wild"
-	line "#MON appears,"
-	cont "your #MON can"
-	cont "fight against it!"
+	text "OAK: Si un"
+	line "#MON sauvage"
+	cont "t'attaque,"
+	cont "réplique avec"
+	cont "ton #MON!"
 	done
 
 _OaksLabOak1RaiseYourYoungPokemonText::
 	text "OAK: <PLAYER>,"
-	line "raise your young"
-	cont "#MON by making"
-	cont "it fight!"
+	line "entraine ton"
+	cont "#MON en le"
+	cont "faisant combattre."
 	done
 
 _OaksLabOak1DeliverParcelText::
 	text "OAK: Oh, <PLAYER>!"
 
-	para "How is my old"
-	line "#MON?"
+	para "Comment va"
+	line "mon #MON?"
 
-	para "Well, it seems to"
-	line "like you a lot."
+	para "On dirait qu'il"
+	line "t'aime bien."
 
-	para "You must be"
-	line "talented as a"
-	cont "#MON trainer!"
+	para "Tu m'as l'air"
+	line "très doué comme"
+	cont "dresseur!"
 
 	para "What? You have"
 	line "something for me?"
@@ -102,16 +98,16 @@ _OaksLabOak1DeliverParcelText::
 
 _OaksLabOak1ParcelThanksText::
 	text_start
-	para "Ah! This is the"
-	line "custom # BALL"
-	cont "I ordered!"
-	cont "Thank you!"
+	para "Ah! C'est la"
+	line "# BALL"
+	cont "que j'avais commandé"
+	cont "Merci!"
 	done
 
 _OaksLabOak1PokemonAroundTheWorldText::
-	text "#MON around the"
-	line "world wait for"
-	cont "you, <PLAYER>!"
+	text "Tous les #MON"
+	line "du monde t'attendent,"
+	cont "<PLAYER>!"
 	done
 
 _OaksLabOak1ReceivedPokeballsText::
@@ -185,107 +181,109 @@ _OaksLabGirlText::
 	done
 
 _OaksLabRivalFedUpWithWaitingText::
-	text "<RIVAL>: Gramps!"
-	line "I'm fed up with"
-	cont "waiting!"
+	text "<RIVAL>: Papi!"
+	line "J'en ai marre"
+	cont "d'attendre!"
 	done
 
 _OaksLabOakChooseMonText::
 	text "OAK: <RIVAL>?"
-	line "Let me think..."
+	line "Pourquoi t'es la?"
 
-	para "Oh, that's right,"
-	line "I told you to"
-	cont "come! Just wait!"
+	para "Ah oui!"
+	line "Je t'avais dit"
+	cont "de me rejoindre."
 
-	para "Here, <PLAYER>!"
+	para "Regarde <PLAYER>!"
 
-	para "There are 3"
-	line "#MON here!"
+	para "Il y a 3"
+	line "#MON ici!"
 
 	para "Haha!"
 
-	para "They are inside"
-	line "the # BALLs."
+	para "Ils sont dans"
+	line "des # BALLs."
 
-	para "When I was young,"
-	line "I was a serious"
-	cont "#MON trainer!"
+	para "Fut un temps,"
+	line "j'étais un grand"
+	cont "dresseur, eh oui!"
 
-	para "In my old age, I"
-	line "have only 3 left,"
-	cont "but you can have"
-	cont "one! Choose!"
+	para "Mais maintenant,"
+	line "je n'ai plus que"
+	cont "3 #MON."
+	cont "Choisis-en un!"
 	done
 
 _OaksLabRivalWhatAboutMeText::
-	text "<RIVAL>: Hey!"
-	line "Gramps! What"
-	cont "about me?"
+	text "<RIVAL>: Hé!"
+	line "Papi! Et moi?"
+	cont "J'en veux un aussi!"
 	done
 
 _OaksLabOakBePatientText::
-	text "OAK: Be patient!"
-	line "<RIVAL>, you can"
-	cont "have one too!"
+	text "OAK: Sois patient"
+	line "<RIVAL>, tu en auras"
+	cont "un aussi."
 	done
 
 _OaksLabOakDontGoAwayYetText::
-	text "OAK: Hey! Don't go"
-	line "away yet!"
+	text "OAK: Hé! Ne pars"
+	line "pas tout de suite!"
 	done
 
 _OaksLabRivalIllTakeThisOneText::
-	text "<RIVAL>: I'll take"
-	line "this one, then!"
+	text "<RIVAL>: Je vais"
+	line "prendre celui-ci."
 	done
 
 _OaksLabRivalReceivedMonText::
-	text "<RIVAL> received"
-	line "a @"
+	text "<RIVAL> a choisi"
+	line "un @"
 	text_ram wNameBuffer
 	text "!@"
 	text_end
 
 _OaksLabRivalIllTakeYouOnText::
-	text "<RIVAL>: Wait"
+	text "<RIVAL>: Attends"
 	line "<PLAYER>!"
-	cont "Let's check out"
-	cont "our #MON!"
+	cont "Viens, on essaie"
+	cont "nos #MON!"
 
-	para "Come on, I'll take"
-	line "you on!"
+	para "Allez, viens te"
+	line "battre, minable!"
 	done
 
 _OaksLabRivalIPickedTheWrongPokemonText::
-	text "WHAT?"
-	line "Unbelievable!"
-	cont "I picked the"
-	cont "wrong #MON!"
+	text "QUOI?"
+	line "Incroyable!"
+	cont "Je n'ai pas pris"
+	cont "le bon #MON!"
 	prompt
 
 _OaksLabRivalAmIGreatOrWhatText::
-	text "<RIVAL>: Yeah! Am"
-	line "I great or what?"
+	text "<RIVAL>: Héhé,"
+	line "Je suis le meilleur"
+	cont "ou quoi?"
 	prompt
 
 _OaksLabRivalSmellYouLaterText::
-	text "<RIVAL>: Okay!"
-	line "I'll make my"
-	cont "#MON fight to"
-	cont "toughen it up!"
+	text "<RIVAL>: Allez!"
+	line "Je vais entrainer"
+	cont "mon #MON pour"
+	cont "qu'il soit encore"
+	cont "plus fort."
 
-	para "<PLAYER>! Gramps!"
-	line "Smell you later!"
+	para "<PLAYER>! Papi!"
+	line "A plus dans l'bus!"
 	done
 
 _OaksLabRivalGrampsText::
-	text "<RIVAL>: Gramps!"
+	text "<RIVAL>: Papi!"
 	done
 
 _OaksLabRivalWhatDidYouCallMeForText::
-	text "<RIVAL>: What did"
-	line "you call me for?"
+	text "<RIVAL>: Pourquoi"
+	line "tu m'as appelé?"
 	done
 
 _OaksLabOakIHaveARequestText::
