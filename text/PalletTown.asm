@@ -1,25 +1,26 @@
 _PalletTownOakHeyWaitDontGoOutText::
-	text "OAK: Hey! Wait!"
-	line "Don't go out!@"
+	text "OAK: Hé! Attends!"
+	line "Ne sors pas!@"
 	text_end
 
 _PalletTownOakItsUnsafeText::
-	text "OAK: It's unsafe!"
-	line "Wild #MON live"
-	cont "in tall grass!"
+	text "OAK: Attention,"
+	line "c'est dangereux!"
+	cont "Des #MON"
+	cont "vivent dans les"
+	cont "hautes herbes."
 
-	para "You need your own"
-	line "#MON for your"
-	cont "protection."
-	cont "I know!"
+	para "Tu as besoin d'un"
+	line "#MON pour te"
+	cont "protéger."
+	cont "Je sais!"
 
-	para "Here, come with"
-	line "me!"
+	para "Viens avec moi!"
 	done
 
 _PalletTownGirlText::
-	text "I'm raising"
-	line "#MON too!"
+	text "Moi aussi j'éleve"
+	line "des #MON!"
 
 	para "When they get"
 	line "strong, they can"

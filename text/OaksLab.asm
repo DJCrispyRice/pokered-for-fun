@@ -85,9 +85,8 @@ _OaksLabOak1DeliverParcelText::
 	para "On dirait qu'il"
 	line "t'aime bien."
 
-	para "Tu m'as l'air"
-	line "très doué comme"
-	cont "dresseur!"
+	para "Tu m'as l'air doué"
+	line "comme dresseur"
 
 	para "What? You have"
 	line "something for me?"
@@ -262,8 +261,8 @@ _OaksLabRivalIPickedTheWrongPokemonText::
 
 _OaksLabRivalAmIGreatOrWhatText::
 	text "<RIVAL>: Héhé,"
-	line "Je suis le meilleur"
-	cont "ou quoi?"
+	line "Je suis le"
+	cont "meilleur ou quoi?"
 	prompt
 
 _OaksLabRivalSmellYouLaterText::
@@ -287,55 +286,60 @@ _OaksLabRivalWhatDidYouCallMeForText::
 	done
 
 _OaksLabOakIHaveARequestText::
-	text "OAK: Oh right! I"
-	line "have a request"
-	cont "of you two."
+	text "OAK: Ah oui!"
+	line "Je voudrais vous"
+	cont "demander quelque"
+	cont "chose."
 	done
 
 _OaksLabOakMyInventionPokedexText::
-	text "On the desk there"
-	line "is my invention,"
-	cont "#DEX!"
+	text "Vous trouverez sur"
+	line "mon bureau ma"
+	cont "nouvelle invention,"
+	cont "le #DEX!"
 
-	para "It automatically"
-	line "records data on"
-	cont "#MON you've"
-	cont "seen or caught!"
+	para "Elle enregistre"
+	line "les données des"
+	cont "#MON que vous"
+	cont "rencontrez ou" 
+	cont "capturez."
 
-	para "It's a hi-tech"
-	line "encyclopedia!"
+	para "C'est une"
+	line "encyclopédie"
+	cont "moderne!"
 	done
 
 _OaksLabOakGotPokedexText::
-	text "OAK: <PLAYER> and"
-	line "<RIVAL>! Take"
-	cont "these with you!"
+	text "OAK: <PLAYER>,"
+	line "<RIVAL>!"
+	cont "Prenez-en un"
+	cont "chacun."
 
-	para "<PLAYER> got"
-	line "#DEX from OAK!@"
+	para "<PLAYER> obtient"
+	line "#DEX de OAK!@"
 	text_end
 
 _OaksLabOakThatWasMyDreamText::
-	text "To make a complete"
-	line "guide on all the"
-	cont "#MON in the"
-	cont "world..."
+	text "Créer le plus grand"
+	line "guide sur les"
+	cont "#MON du"
+	cont "monde entier..."
 
-	para "That was my dream!"
+	para "C'était mon rêve!"
 
-	para "But, I'm too old!"
-	line "I can't do it!"
+	para "Mais je suis trop"
+	line "vieux maintenant."
 
-	para "So, I want you two"
-	line "to fulfill my"
-	cont "dream for me!"
+	para "Je veux que vous"
+	line "réalisiez mon"
+	cont "rêve."
 
-	para "Get moving, you"
-	line "two!"
+	para "Allez, vous deux!"
 
-	para "This is a great"
-	line "undertaking in"
-	cont "#MON history!"
+	para "Ce sera une grande"
+	line "avancée dans"
+	cont "l'histoire des
+	cont "#MON!"
 	done
 
 _OaksLabRivalLeaveItAllToMeText::

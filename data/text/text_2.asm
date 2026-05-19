@@ -865,10 +865,10 @@ _EnemyMonFaintedText::
 	prompt
 
 _MoneyForWinningText::
-	text "<PLAYER> obtient ¥@"
+	text "<PLAYER> obtient"
+	line "¥@!"
 	text_bcd wAmountMoneyWon, 3 | LEADING_ZEROES | LEFT_ALIGN
 	text_start
-	line "pour sa victoire!"
 	prompt
 
 _TrainerDefeatedText::
@@ -891,8 +891,8 @@ _UseNextMonText::
 
 _Rival1WinText::
 	text "<RIVAL>: Héhé,"
-	line "Je suis le meilleur"
-	cont "ou quoi?"
+	line "Je suis le"
+	cont "meilleur ou quoi?"
 	prompt
 
 _PlayerBlackedOutText2::
